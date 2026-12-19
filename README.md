@@ -105,7 +105,7 @@ Right now that question looks like: *what goes wrong, structurally, when **CEP29
 </td>
 <td width="33%" valign="top" align="center">
 
-### [ML Cardiovascular Risk Prediction](https://github.com/farheena-faridi/ML_Cardiovascular_Risk_Prediction)
+### [CVD Risk Prediction](https://github.com/farheena-faridi/ML_Cardiovascular_Risk_Prediction)
 
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/>
 
@@ -171,10 +171,6 @@ Right now that question looks like: *what goes wrong, structurally, when **CEP29
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=farheena-faridi&layout=compact&hide_border=true&title_color=FF6B6B&text_color=c9d1d9&bg_color=0D1117&langs_count=8&hide=Jupyter%20Notebook"/>
 </p>
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=farheena-faridi&hide_border=true&background=0D1117&ring=4ECDC4&fire=FF6B6B&currStreakLabel=4ECDC4&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e"/>
-</p>
-
 <br/>
 
 <!-- ───────────────────────── MILESTONES ───────────────────────── -->
@@ -208,7 +204,7 @@ Right now that question looks like: *what goes wrong, structurally, when **CEP29
 
 <br/>
 
-<p align="center"><i>Always happy to talk computational, neuroscience, human genetics, or reproducible bioinformatics — reach out if any of this overlaps with what you're working on.</i></p>
+<p align="center"><i>Always happy to talk computational neuroscience, human genetics, or reproducible bioinformatics — reach out if any of this overlaps with what you're working on.</i></p>
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=2,6,12,20&height=120&section=footer"/>
