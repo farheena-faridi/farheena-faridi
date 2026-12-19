@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=F76E6E&center=true&vCenter=true&multiline=false&width=700&lines=Final-year+MSc+Bioinformatics%2C+University+of+Mumbai;Studying+CEP290+%26+primary+cilia+in+brain+organoids;Protein+interactions+%7C+rare+disease+%7C+NGS;Reproducible%2C+data-driven+biology" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=F76E6E&center=true&vCenter=true&multiline=false&width=700&lines=Final-year+MSc+Bioinformatics%2C+University+of+Mumbai;Studying+CEP290+%26+primary+cilia+in+brain+organoids;Protein+interactions+%7C+Neurological+Disorder+%7C+NGS;Reproducible%2C+data-driven+biology" alt="Typing SVG"/>
 </p>
 
 <p align="center">
@@ -105,7 +105,7 @@ Right now that question looks like: *what goes wrong, structurally, when **CEP29
 </td>
 <td width="33%" valign="top" align="center">
 
-### [CVD Risk Prediction](https://github.com/farheena-faridi/ML_Cardiovascular_Risk_Prediction)
+### [ML Cardiovascular Risk Prediction Model](https://github.com/farheena-faridi/ML_Cardiovascular_Risk_Prediction)
 
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/>
 
