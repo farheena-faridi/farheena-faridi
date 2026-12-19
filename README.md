@@ -1,5 +1,5 @@
 <h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=24&duration=3000&pause=1000&color=2E8B57&center=true&vCenter=true&width=700&lines=Farheena+Faridi;MSc+Bioinformatics+Candidate;Computational+Biology+%7C+Genomics;Reproducible+Biomedical+Research" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=24&duration=3000&pause=1000&color=2E8B57&center=true&vCenter=true&width=700&lines=Farheena+Faridi;MSc+Bioinformatics+Candidate;Computational+Neuroscience+%7C+Human+Genetics;Reproducible+Biomedical+Research" alt="Typing SVG" />
 </h1>
 
 <p align="center">
@@ -16,17 +16,24 @@
 
 ### Research Profile
 
-Final-year **M.Sc. Bioinformatics** candidate (CGPA 9.09/10, Guru Nanak Khalsa College, University of Mumbai) working at the interface of **genomics, computational biology, and scientific software development**. My research direction integrates genomics, bioinformatics, and computational analysis to investigate biological systems, connect molecular variation with phenotype, and support reproducible biomedical research — with a focus on **genotype–phenotype relationships**, **rare disease mechanisms**, and **multimodal biological data integration**.
+Final-year **M.Sc. Bioinformatics** candidate (CGPA 9.09/10, Guru Nanak Khalsa College, University of Mumbai) with research interests spanning **neuroscience, human genetics, molecular biology, and neurodevelopmental disorders**. I'm interested in how genetic mutations influence cellular organisation, molecular interactions, and neuronal function — and how these changes give rise to disease phenotypes — by integrating computational approaches with experimental biology.
 
-- 🔬 Proposing an MSc dissertation on **evidence-integrated prioritization of candidate genetic modifiers in Dravet syndrome (SCN1A)** — combining PPI networks, tissue-specific expression, phenotype annotations, and literature evidence into an explainable ranking framework.
+My current research investigates the mechanisms underlying **axonemal disorganisation associated with CEP290 deficiency in neuronal primary cilia**, drawing on human iPSC-derived brain organoid models of Joubert syndrome as the basis for computational and biological investigation.
+
+- 🧠 Ongoing MSc dissertation: **Computational Investigation of Molecular Mechanisms Underlying Axonemal Disorganisation in CEP290-Deficient Primary Cilia** — integrating protein-domain information, ciliary protein localisation, and PPI evidence (CiliaHub, CiliaPro, STRING) with transcriptomic data to prioritize candidate molecular interactions and build testable hypotheses.
 - 🧬 Submitted validated molecular sequence data to **NCBI GenBank** (Accession No. [PV533907](https://www.ncbi.nlm.nih.gov/nuccore/2957581691)) from undergraduate microalgal biotechnology research.
 - 🧫 Experience spans Linux-based **NGS workflows**, sequencing quality control, and biological database mining across academic and applied research settings.
 - 🌍 Active member, **European Society of Human Genetics (ESHG)**.
 
+### Selected Research Fit
+
+`Molecular & Cellular Neuroscience` · `Neurodevelopmental Disorders & Rare Genetic Disease` · `Primary Cilia Biology & Axonemal Organisation`
+`Protein–Protein Interactions & Functional Genomics` · `Cellular Organisation & Neuronal Function` · `Computational & Experimental Human Genetics`
+
 ### Research Interests
 
-`Human Genetics` · `Genotype–Phenotype Relationships` `Genomics & NGS Analysis` · `Computational Biology`
-`Multimodal Biological Data Integration` · `Rare Disease Mechanisms` · `Functional Genomics` · `Reproducible Biomedical Research`
+`Human Genetics` · `Functional Genomics` · `Multimodal Biological Data Integration` · `Genotype–Phenotype Relationships`
+`Rare Disease Biology` · `Computational Genomics` · `Protein Localisation & Interaction Studies` · `Neuronal Cell Biology`
 
 ---
 
@@ -43,15 +50,14 @@ Final-year **M.Sc. Bioinformatics** candidate (CGPA 9.09/10, Guru Nanak Khalsa C
 ### Tools & Technical Skills
 
 <p align="left">
-  <img src="https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
   <img src="https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white"/>
   <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white"/>
   <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Java%20Swing-007396?style=flat-square&logo=openjdk&logoColor=white"/>
   <br/>
   <img src="https://img.shields.io/badge/FastQC-NGS%20QC-2E8B57?style=flat-square"/>
   <img src="https://img.shields.io/badge/NCBI%20%7C%20GenBank-Genomic%20Databases-005EB8?style=flat-square"/>
+  <img src="https://img.shields.io/badge/STRING%20%7C%20CiliaHub%20%7C%20CiliaPro-PPI%20%26%20Ciliary%20Databases-2E8B57?style=flat-square"/>
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>
 </p>
 
@@ -80,4 +86,4 @@ Final-year **M.Sc. Bioinformatics** candidate (CGPA 9.09/10, Guru Nanak Khalsa C
 
 ---
 
-<p align="center"><i>Open to collaborations in computational genomics, human genetics, and reproducible bioinformatics research.</i></p>
+<p align="center"><i>Open to collaborations in computational neuroscience, human genetics, and reproducible bioinformatics research.</i></p>
