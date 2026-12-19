@@ -20,10 +20,10 @@ Final-year **M.Sc. Bioinformatics** candidate (CGPA 9.09/10, Guru Nanak Khalsa C
 
 My current research investigates the mechanisms underlying **axonemal disorganisation associated with CEP290 deficiency in neuronal primary cilia**, drawing on human iPSC-derived brain organoid models of Joubert syndrome as the basis for computational and biological investigation.
 
-- 🧠 Ongoing MSc dissertation: **Computational Investigation of Molecular Mechanisms Underlying Axonemal Disorganisation in CEP290-Deficient Primary Cilia** — integrating protein-domain information, ciliary protein localisation, and PPI evidence (CiliaHub, CiliaPro, STRING) with transcriptomic data to prioritize candidate molecular interactions and build testable hypotheses.
-- 🧬 Submitted validated molecular sequence data to **NCBI GenBank** (Accession No. [PV533907](https://www.ncbi.nlm.nih.gov/nuccore/2957581691)) from undergraduate microalgal biotechnology research.
-- 🧫 Experience spans Linux-based **NGS workflows**, sequencing quality control, and biological database mining across academic and applied research settings.
-- 🌍 Active member, **European Society of Human Genetics (ESHG)**.
+- Ongoing MSc dissertation: **Computational Investigation of Molecular Mechanisms Underlying Axonemal Disorganisation in CEP290-Deficient Primary Cilia** — integrating protein-domain information, ciliary protein localisation, and PPI evidence (CiliaHub, CiliaPro, STRING) with transcriptomic data to prioritize candidate molecular interactions and build testable hypotheses.
+- Submitted validated molecular sequence data to **NCBI GenBank** (Accession No. [PV533907](https://www.ncbi.nlm.nih.gov/nuccore/2957581691)) from undergraduate microalgal biotechnology research.
+- Experience spans Linux-based **NGS workflows**, sequencing quality control, and biological database mining across academic and applied research settings.
+- Active member, **European Society of Human Genetics (ESHG)**.
 
 ### Selected Research Fit
 
@@ -78,11 +78,11 @@ My current research investigates the mechanisms underlying **axonemal disorganis
 
 ### Achievements
 
-- 🏆 Sumitomo Scholarship recipient (2022–2023, 2024–2025) for outstanding academic performance
-- 🥇 Winner, 22nd National Level Microbiolympiad (Micropodium), 2024
-- 🧬 Molecular sequence submitted to NCBI GenBank (PV533907)
-- 🎤 Biotechnology Event Spokesperson, Genaces, Jai Hind College, 2023
-- 🏥 Observed Clinical Cancer Genetic Counselling under Dr. Rajiv Sarin, Tata Memorial Hospital
+- Sumitomo Scholarship recipient (2022–2023, 2024–2025) for outstanding academic performance
+- Winner, 22nd National Level Microbiolympiad (Micropodium), 2024
+- Molecular sequence submitted to NCBI GenBank (PV533907)
+- Biotechnology Event Spokesperson, Genaces, Jai Hind College, 2023
+- Observed Clinical Cancer Genetic Counselling under Dr. Rajiv Sarin, Tata Memorial Hospital
 
 ---
 
