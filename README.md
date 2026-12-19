@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=F76E6E&center=true&vCenter=true&multiline=false&width=700&lines=Final-year+MSc+Bioinformatics%2C+University+of+Mumbai;Studying+CEP290+%26+primary+cilia+in+brain+organoids;Protein+interactions+%7C+Neurological+Disorder+%7C+NGS;Reproducible%2C+data-driven+biology" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=F76E6E&center=true&vCenter=true&multiline=false&width=700&lines=Final-year+MSc+Bioinformatics%2C+University+of+Mumbai;Studying+CEP290+%26+primary+cilia+in+brain+organoids;Protein+interactions+%7C+Neurological+Disorders+%7C+NGS;Reproducible%2C+data-driven+biology" alt="Typing SVG"/>
 </p>
 
 <p align="center">
