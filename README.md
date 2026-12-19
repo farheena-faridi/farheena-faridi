@@ -1,89 +1,105 @@
-<h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=24&duration=3000&pause=1000&color=2E8B57&center=true&vCenter=true&width=700&lines=Farheena+Faridi;MSc+Bioinformatics+Candidate;Computational+Neuroscience+%7C+Human+Genetics;Reproducible+Biomedical+Research" alt="Typing SVG" />
-</h1>
-
 <p align="center">
-  <a href="https://linkedin.com/in/farheena-faridi-9250a5262"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://www.ncbi.nlm.nih.gov/nuccore/2957581691"><img src="https://img.shields.io/badge/NCBI%20GenBank-005EB8?style=for-the-badge&logo=ncbi&logoColor=white" alt="NCBI GenBank"/></a>
-  <a href="mailto:farheenafaridi@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=2,6,12,20&height=180&section=header&text=Farheena%20Faridi&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=MSc%20Bioinformatics%20%7C%20Human%20Genetics%20%7C%20Neuroscience&descAlignY=58&descSize=18"/>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=farheena-faridi&color=2E8B57&style=flat-square&label=Profile+Views" alt="Profile views"/>
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=F76E6E&center=true&vCenter=true&width=650&lines=Axonemal+disorganisation+%26+CEP290;Primary+cilia+%7C+brain+organoids;Protein+interactions+%7C+rare+disease;Reproducible%2C+data-driven+biology" alt="Typing SVG"/>
 </p>
 
----
+<p align="center">
+  <a href="https://linkedin.com/in/farheena-faridi-9250a5262"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="https://www.ncbi.nlm.nih.gov/nuccore/2957581691"><img src="https://img.shields.io/badge/NCBI%20GenBank-FF6B35?style=for-the-badge&logo=ncbi&logoColor=white"/></a>
+  <a href="mailto:farheenafaridi@gmail.com"><img src="https://img.shields.io/badge/Email-8E44AD?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+</p>
 
-### Research Profile
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=farheena-faridi&color=blueviolet&style=for-the-badge&label=Profile+Views"/>
+</p>
 
-Final-year **M.Sc. Bioinformatics** candidate (CGPA 9.09/10, Guru Nanak Khalsa College, University of Mumbai) with research interests spanning **neuroscience, human genetics, molecular biology, and neurodevelopmental disorders**. I'm interested in how genetic mutations influence cellular organisation, molecular interactions, and neuronal function — and how these changes give rise to disease phenotypes — by integrating computational approaches with experimental biology.
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=2,6,12,20&height=3"/>
+</p>
 
-My current research investigates the mechanisms underlying **axonemal disorganisation associated with CEP290 deficiency in neuronal primary cilia**, drawing on human iPSC-derived brain organoid models of Joubert syndrome as the basis for computational and biological investigation.
+## Who I am
 
-- Ongoing MSc dissertation: **Computational Investigation of Molecular Mechanisms Underlying Axonemal Disorganisation in CEP290-Deficient Primary Cilia** — integrating protein-domain information, ciliary protein localisation, and PPI evidence (CiliaHub, CiliaPro, STRING) with transcriptomic data to prioritize candidate molecular interactions and build testable hypotheses.
-- Submitted validated molecular sequence data to **NCBI GenBank** (Accession No. [PV533907](https://www.ncbi.nlm.nih.gov/nuccore/2957581691)) from undergraduate microalgal biotechnology research.
-- Experience spans Linux-based **NGS workflows**, sequencing quality control, and biological database mining across academic and applied research settings.
-- Active member, **European Society of Human Genetics (ESHG)**.
+I'm in my final year of an **M.Sc. in Bioinformatics** at Guru Nanak Khalsa College, University of Mumbai (CGPA 9.09/10). I got into this field because I wanted to understand disease from the molecule up — how a single faulty gene turns into a clinical phenotype — and bioinformatics turned out to be the toolkit that lets me actually chase that question.
 
-### Selected Research Fit
+Right now that question looks like: what goes wrong, structurally, when **CEP290** is lost from a neuron's primary cilium? My dissertation works through this using iPSC-derived brain organoid models of Joubert syndrome, pulling together protein-domain data, ciliary localisation evidence, and protein-protein interaction networks (CiliaHub, CiliaPro, STRING) with transcriptomic data to narrow in on candidate interactions worth testing at the bench.
 
-`Molecular & Cellular Neuroscience` · `Neurodevelopmental Disorders & Rare Genetic Disease` · `Primary Cilia Biology & Axonemal Organisation`
-`Protein–Protein Interactions & Functional Genomics` · `Cellular Organisation & Neuronal Function` · `Computational & Experimental Human Genetics`
+A few other things worth knowing about me:
 
-### Research Interests
+- I submitted sequence data from undergraduate microalgal biotechnology work to **NCBI GenBank** — Accession [PV533907](https://www.ncbi.nlm.nih.gov/nuccore/2957581691).
+- I've worked hands-on with Linux-based NGS pipelines, sequencing QC, and mining biological databases, both in coursework and applied research.
+- I'm a member of the **European Society of Human Genetics (ESHG)**.
 
-`Human Genetics` · `Functional Genomics` · `Multimodal Biological Data Integration` · `Genotype–Phenotype Relationships`
-`Rare Disease Biology` · `Computational Genomics` · `Protein Localisation & Interaction Studies` · `Neuronal Cell Biology`
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=2,6,12,20&height=3"/>
+</p>
 
----
+## Where my research interests sit
 
-### Featured Research & Software Projects
+`Molecular & Cellular Neuroscience` · `Neurodevelopmental & Rare Genetic Disease` · `Primary Cilia Biology`
+`Protein–Protein Interactions` · `Functional Genomics` · `Human Genetics` · `Genotype–Phenotype Mapping`
 
-| Project | Description | Stack |
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=2,6,12,20&height=3"/>
+</p>
+
+## Things I've built
+
+| Project | What it does | Stack |
 |---|---|---|
-| **[Accessionary](https://github.com/farheena-faridi/Accessionary)** | C++ utility that identifies the originating biological database of accession numbers (RefSeq, DDBJ, PDB, and more) via pattern recognition and validation. | `C++` |
-| **[Phred Score Decoder](https://github.com/farheena-faridi/Phred-Score-Decoder)** | Java tool integrated into FastQC that automates interpretation of sequencing quality scores via ASCII encoding detection, with an interactive Swing visualization of PHRED score conversions. | `Java` |
-| **[ML Cardiovascular Risk Prediction](https://github.com/farheena-faridi/ML_Cardiovascular_Risk_Prediction)** | ML pipeline on 70k patient records (Kaggle CVD dataset); compares Logistic Regression, Decision Tree, Random Forest, and tuned Gradient Boosting (≈74% accuracy, 0.80 ROC-AUC), with a Tkinter risk-estimation GUI. | `Python` · `Scikit-learn` |
+| **[Accessionary](https://github.com/farheena-faridi/Accessionary)** | Figures out which biological database an accession number came from (RefSeq, DDBJ, PDB, and others) using pattern recognition and validation. | `C++` |
+| **[Phred Score Decoder](https://github.com/farheena-faridi/Phred-Score-Decoder)** | A FastQC add-on that decodes sequencing quality scores from ASCII encoding, with an interactive Swing GUI for visualising PHRED conversions. | `Java` |
+| **[ML Cardiovascular Risk Prediction](https://github.com/farheena-faridi/ML_Cardiovascular_Risk_Prediction)** | Trained and compared Logistic Regression, Decision Tree, Random Forest, and tuned Gradient Boosting on 70k patient records (Kaggle CVD dataset) — best model hit ~74% accuracy, 0.80 ROC-AUC — wrapped in a Tkinter GUI for risk estimation. | `Python` · `Scikit-learn` |
 
----
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=2,6,12,20&height=3"/>
+</p>
 
-### Tools & Technical Skills
+## Tools I reach for
 
 <p align="left">
-  <img src="https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white"/>
-  <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Java%20Swing-007396?style=flat-square&logo=openjdk&logoColor=white"/>
-  <br/>
-  <img src="https://img.shields.io/badge/FastQC-NGS%20QC-2E8B57?style=flat-square"/>
-  <img src="https://img.shields.io/badge/NCBI%20%7C%20GenBank-Genomic%20Databases-005EB8?style=flat-square"/>
-  <img src="https://img.shields.io/badge/STRING%20%7C%20CiliaHub%20%7C%20CiliaPro-PPI%20%26%20Ciliary%20Databases-2E8B57?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>
-</p>
-
----
-
-### GitHub Analytics
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=farheena-faridi&show_icons=true&count_private=false&hide_border=true&theme=tokyonight&title_color=2E8B57&icon_color=2E8B57" alt="GitHub Stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=farheena-faridi&layout=compact&hide_border=true&theme=tokyonight&title_color=2E8B57&langs_count=8&hide=Jupyter%20Notebook" alt="Top Languages"/>
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Linux-E95420?style=for-the-badge&logo=linux&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+  <br/><br/>
+  <img src="https://img.shields.io/badge/FastQC-NGS%20QC-16A085?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/NCBI%20%7C%20GenBank-Genomic%20Databases-E67E22?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/STRING%20%7C%20CiliaHub%20%7C%20CiliaPro-PPI%20%26%20Ciliary%20DBs-9B59B6?style=for-the-badge"/>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=farheena-faridi&theme=tokyonight&hide_border=true&ring=2E8B57&fire=2E8B57" alt="GitHub Streak"/>
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=2,6,12,20&height=3"/>
 </p>
 
----
+## GitHub activity
 
-### Achievements
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=farheena-faridi&show_icons=true&count_private=false&hide_border=true&theme=radical&title_color=FF6B6B&icon_color=4ECDC4&text_color=c9d1d9&bg_color=0D1117"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=farheena-faridi&layout=compact&hide_border=true&theme=radical&title_color=FF6B6B&text_color=c9d1d9&bg_color=0D1117&langs_count=8&hide=Jupyter%20Notebook"/>
+</p>
 
-- Sumitomo Scholarship recipient (2022–2023, 2024–2025) for outstanding academic performance
-- Winner, 22nd National Level Microbiolympiad (Micropodium), 2024
-- Molecular sequence submitted to NCBI GenBank (PV533907)
-- Biotechnology Event Spokesperson, Genaces, Jai Hind College, 2023
-- Observed Clinical Cancer Genetic Counselling under Dr. Rajiv Sarin, Tata Memorial Hospital
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=farheena-faridi&hide_border=true&background=0D1117&ring=4ECDC4&fire=FF6B6B&currStreakLabel=4ECDC4"/>
+</p>
 
----
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=2,6,12,20&height=3"/>
+</p>
 
-<p align="center"><i>Open to collaborations in computational neuroscience, human genetics, and reproducible bioinformatics research.</i></p>
+## A few milestones
+
+- Sumitomo Scholarship recipient, two years running (2022–23 and 2024–25), for academic performance.
+- Won the 22nd National Level Microbiolympiad (Micropodium), 2024.
+- Sequence data published to NCBI GenBank under PV533907.
+- Spoke at Genaces, Jai Hind College (2023), representing the biotechnology department.
+- Spent time observing clinical cancer genetic counselling under Dr. Rajiv Sarin at Tata Memorial Hospital — one of the experiences that pulled me toward translating genetics into patient-facing outcomes.
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=2,6,12,20&height=120&section=footer"/>
+</p>
+
+<p align="center"><i>Always happy to talk computational neuroscience, human genetics, or reproducible bioinformatics — reach out if any of this overlaps with what you're working on.</i></p>
