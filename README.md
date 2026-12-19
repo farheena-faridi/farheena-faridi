@@ -105,7 +105,7 @@ Right now that question looks like: *what goes wrong, structurally, when **CEP29
 </td>
 <td width="33%" valign="top" align="center">
 
-### [CVD Risk Prediction](https://github.com/farheena-faridi/ML_Cardiovascular_Risk_Prediction)
+### [ML Cardiovascular Risk Prediction](https://github.com/farheena-faridi/ML_Cardiovascular_Risk_Prediction)
 
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/>
 
@@ -208,7 +208,7 @@ Right now that question looks like: *what goes wrong, structurally, when **CEP29
 
 <br/>
 
-<p align="center"><i>Always happy to talk computational neuroscience, human genetics, or reproducible bioinformatics — reach out if any of this overlaps with what you're working on.</i></p>
+<p align="center"><i>Always happy to talk computational, neuroscience, human genetics, or reproducible bioinformatics — reach out if any of this overlaps with what you're working on.</i></p>
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=2,6,12,20&height=120&section=footer"/>
